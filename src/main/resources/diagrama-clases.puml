@@ -1,0 +1,10 @@
+@startuml
+class ExpertoEnInformacion {
+}
+class Creador {
+}
+class Controlador {
+}
+Creador --> ExpertoEnInformacion : crea
+Controlador --> Creador : usa
+@enduml
